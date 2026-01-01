@@ -1,0 +1,79 @@
+﻿@model IEnumerable<OnlineShop.Models.Product>
+
+<h2 class="fw-semibold mb-4">Produse în așteptare pentru aprobare</h2>
+
+@if (!Model.Any())
+{
+    <p class="text-muted">Nu există produse în așteptare.</p>
+}
+else
+{
+    <div class="row g-4">
+        @* wrapper NOU: grid cu spațiere *@
+
+        @foreach (var item in Model)
+        {
+        <div class="col-12 col-md-6">
+            @* NOU: exact 2 produse pe rând *@
+            <div class="card h-100 p-4 border-0 rounded-4 shadow-sm">
+                @* h-100 pentru aliniere perfectă *@
+
+                <div class="d-flex justify-content-between align-items-start mb-3">
+                    <div>
+                        <h4 class="fw-semibold mb-1">@item.Title</h4>
+                        <span class="text-muted small">de @item.User.UserName</span>
+                    </div>
+
+                    <span class="badge rounded-pill bg-warning text-dark px-3 py-2">
+                        În așteptare
+                    </span>
+                </div>
+
+                <div class="row g-3">
+                    <div class="col-md-8">
+                        <p class="mb-2"><strong>Categorie:</strong> @item.Category?.Name</p>
+                        <p class="mb-2"><strong>Descriere:</strong> @item.Description</p>
+                        <p class="mb-2"><strong>Stoc:</strong> @item.Stock</p>
+                    </div>
+
+                    @if (!string.IsNullOrEmpty(item.ImageUrl))
+                    {
+                        <div class="col-md-4 text-end">
+                            <img src="@item.ImageUrl"
+                                 alt="@item.Title"
+                                 class="img-fluid rounded-3 shadow-sm"
+                                 style="max-height:140px; object-fit:cover;">
+                        </div>
+                    }
+                </div>
+
+                <hr class="my-4">
+
+                <form asp-action="Reject" method="post">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" name="id" value="@item.Id" />
+
+                    <div class="d-flex gap-2 mb-3">
+                        <button formaction="/Products/Approve"
+                                class="btn btn-success btn-sm rounded-pill px-4">
+                                Acceptă
+                        </button>
+
+                        <button type="submit"
+                                class="btn btn-outline-danger btn-sm rounded-pill px-4">
+                            Respinge
+                        </button>
+                    </div>
+
+                    <textarea name="feedback"
+                          class="form-control rounded-3"
+                          style="min-height: 100px;"
+                          placeholder="Scrie feedback pentru colaborator (opțional)..."></textarea>
+                </form>
+
+            </div>
+        </div>
+        }
+
+    </div> @* sfârșit row *@
+}

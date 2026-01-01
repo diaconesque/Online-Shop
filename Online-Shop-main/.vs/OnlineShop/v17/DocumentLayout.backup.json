@@ -1,0 +1,375 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|c:\\users\\administrator\\desktop\\online-shop-main\\online-shop-main\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|solutionrelative:views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|c:\\users\\administrator\\desktop\\online-shop-main\\online-shop-main\\views\\wishlist\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|solutionrelative:views\\wishlist\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|c:\\users\\administrator\\desktop\\online-shop-main\\online-shop-main\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|solutionrelative:views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|c:\\users\\administrator\\desktop\\online-shop-main\\online-shop-main\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|solutionrelative:views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|c:\\users\\administrator\\desktop\\online-shop-main\\online-shop-main\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|solutionrelative:views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|c:\\users\\administrator\\desktop\\online-shop-main\\online-shop-main\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|c:\\users\\administrator\\desktop\\online-shop-main\\online-shop-main\\views\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|solutionrelative:views\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|c:\\users\\administrator\\desktop\\online-shop-main\\online-shop-main\\views\\users\\show.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|solutionrelative:views\\users\\show.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|c:\\users\\administrator\\desktop\\online-shop-main\\online-shop-main\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|solutionrelative:views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|c:\\users\\administrator\\desktop\\online-shop-main\\online-shop-main\\views\\reviews\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|solutionrelative:views\\reviews\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|c:\\users\\administrator\\desktop\\online-shop-main\\online-shop-main\\views\\products\\proposedproducts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|solutionrelative:views\\products\\proposedproducts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|c:\\users\\administrator\\desktop\\online-shop-main\\online-shop-main\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|solutionrelative:views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|c:\\users\\administrator\\desktop\\online-shop-main\\online-shop-main\\views\\products\\show.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|solutionrelative:views\\products\\show.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|c:\\users\\administrator\\desktop\\online-shop-main\\online-shop-main\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|solutionrelative:views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|c:\\users\\administrator\\desktop\\online-shop-main\\online-shop-main\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|solutionrelative:views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|c:\\users\\administrator\\desktop\\online-shop-main\\online-shop-main\\views\\products\\pendingproducts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|solutionrelative:views\\products\\pendingproducts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|c:\\users\\administrator\\desktop\\online-shop-main\\online-shop-main\\views\\shared\\produsinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|solutionrelative:views\\shared\\produsinfo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|c:\\users\\administrator\\desktop\\online-shop-main\\online-shop-main\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|solutionrelative:views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|c:\\users\\administrator\\desktop\\online-shop-main\\online-shop-main\\onlineshop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|solutionrelative:onlineshop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|c:\\users\\administrator\\desktop\\online-shop-main\\online-shop-main\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|c:\\users\\administrator\\desktop\\online-shop-main\\online-shop-main\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CA907071-CB11-0194-966B-5BB506471642}|OnlineShop.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Users\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Users\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Users\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Users\\Edit.cshtml",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAswKQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-01T18:35:15.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Show.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Users\\Show.cshtml",
+              "RelativeDocumentMoniker": "Views\\Users\\Show.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Users\\Show.cshtml",
+              "RelativeToolTip": "Views\\Users\\Show.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-01T18:04:58.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Users\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Users\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Users\\Index.cshtml",
+              "RelativeToolTip": "Views\\Users\\Index.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAEUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-01T18:00:16.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Reviews\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Reviews\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Reviews\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Reviews\\Edit.cshtml",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAswK8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-01T17:33:50.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Orders\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Orders\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Orders\\Index.cshtml",
+              "RelativeToolTip": "Views\\Orders\\Index.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAEQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-01T17:25:36.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAPgAAAAAAAAAAAAswAcBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-01T17:06:53.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Show.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Products\\Show.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\Show.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Products\\Show.cshtml",
+              "RelativeToolTip": "Views\\Products\\Show.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-01T16:26:52.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Wishlist\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Wishlist\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Wishlist\\Index.cshtml",
+              "RelativeToolTip": "Views\\Wishlist\\Index.cshtml",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAswJ4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-31T17:38:59.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProposedProducts.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Products\\ProposedProducts.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\ProposedProducts.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Products\\ProposedProducts.cshtml",
+              "RelativeToolTip": "Views\\Products\\ProposedProducts.cshtml",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAAAGQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-31T16:08:42.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PendingProducts.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Products\\PendingProducts.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\PendingProducts.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Products\\PendingProducts.cshtml",
+              "RelativeToolTip": "Views\\Products\\PendingProducts.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-31T15:56:42.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAAPgAAAAAAAAAAAAAAAoBAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-31T15:38:51.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Categories\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Categories\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Categories\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Categories\\Edit.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAADAAAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-30T22:38:43.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Categories\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Categories\\Index.cshtml",
+              "RelativeToolTip": "Views\\Categories\\Index.cshtml",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAAIEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-30T22:32:58.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Categories\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Categories\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Categories\\Create.cshtml",
+              "RelativeToolTip": "Views\\Categories\\Create.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAC4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-30T22:15:23.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-30T21:24:02.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAC4AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-30T19:46:38.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T18:06:48.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABYAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-30T17:59:16.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProdusInfo.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Shared\\ProdusInfo.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\ProdusInfo.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\Views\\Shared\\ProdusInfo.cshtml",
+              "RelativeToolTip": "Views\\Shared\\ProdusInfo.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-30T14:21:23.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-30T13:39:48.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OnlineShop.csproj",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\OnlineShop.csproj",
+              "RelativeDocumentMoniker": "OnlineShop.csproj",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Online-Shop-main\\Online-Shop-main\\OnlineShop.csproj",
+              "RelativeToolTip": "OnlineShop.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-30T13:39:20.037Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+﻿@model OnlineShop.ViewModels.ProductEditViewModel
+
+<h2 class="mb-4 fw-semibold text-center">Editează produsul</h2>
+
+<hr class="mb-4" />
+
+<div class="container d-flex justify-content-center align-items-center">
+    <div class="col-md-7">
+
+        <div class="card border-0 shadow-sm rounded form-bg">
+
+            <div class="card-body p-4">
+
+        <div asp-validation-summary="All" class="text-danger mb-3"></div> 
+
+        <form asp-action="Edit" method="post" enctype="multipart/form-data">
+            <input type="hidden" asp-for="Id" />
+
+            <div class="form-group mb-3">
+                <label asp-for="Title" class="form-label">Denumire produs</label>
+                <input asp-for="Title" class="form-control" />
+                <span asp-validation-for="Title" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Description" class="form-label">Descriere</label>
+                <textarea asp-for="Description" class="form-control" rows="3"></textarea>
+                <span asp-validation-for="Description" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Price" class="form-label">Pret (RON)</label>
+                <input asp-for="Price" class="form-control" />
+                <span asp-validation-for="Price" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Stock" class="form-label">Stoc</label>
+                <input asp-for="Stock" class="form-control" />
+                <span asp-validation-for="Stock" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="CategoryId" class="form-label">Categorie</label>
+                <select asp-for="CategoryId" class="form-control" asp-items="ViewBag.CategoryId">
+                    <option value="">-- Selectati categoria --</option>
+                </select>
+                <span asp-validation-for="CategoryId" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label class="form-label">Imagine curenta</label><br />
+                @if (!string.IsNullOrEmpty(Model.ImageUrlCurenta))
+                {
+                    <img src="@Model.ImageUrlCurenta" alt="Imagine produs"
+                         style="max-width: 200px; max-height: 200px" />
+                }
+                else
+                {
+                    <p>(Nu exista imagine salvata)</p>
+                }
+            </div>
+
+            <div class="form-group mb-4">
+                <label asp-for="ImagineNoua" class="form-label">Incarca imagine noua (optional)</label>
+                <input asp-for="ImagineNoua" type="file" class="form-control" />
+                <span asp-validation-for="ImagineNoua" class="text-danger"></span>
+            </div>
+        
+                    <div class="d-flex gap-3">
+                        <input type="submit"
+                               value="Modifică produsul"
+                               class="btn form-btn" />
+
+                        <a asp-action="Index"
+                           class="btn btn-link text-decoration-none text-secondary">
+                            Înapoi la listă
+                        </a>
+                    </div>
+        </form>
+    </div>
+    </div>
+    </div>
+</div>
+
+<style>
+    body {
+        background-color: #f5f5f7; 
+    }
+
+    .form-input {
+        border-radius: 14px; 
+        border: 1px solid #d2d2d7; 
+        padding: 10px 12px;
+        font-size: 15px;
+        background-color: #fff;
+    }
+
+        .form-input:focus {
+            border-color: #0071e3; 
+            box-shadow: 0 0 0 2px rgba(0,113,227,.15);
+        }
+
+    .form-btn {
+        background-color:#000; 
+        color: #fff;
+        border-radius: 999px;
+        padding: 10px 26px;
+        font-weight: 500;
+        border: none;
+    }
+
+        .form-btn:hover {
+            background-color: #005bb5;
+        }
+
+    .form-bg {
+        background-color: #e9efff; 
+    }
+</style>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
+
+
+

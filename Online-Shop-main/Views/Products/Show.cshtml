@@ -1,0 +1,522 @@
+@model OnlineShop.Models.Product
+@using Microsoft.EntityFrameworkCore.Metadata.Internal
+@using System.Security.Claims
+@using System.Linq
+
+@{
+    var currentUserId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+    var canManageProduct = User.IsInRole("Admin") || Model.UserId == currentUserId;
+    double? medie = ViewBag.AverageRating as double?;
+    bool canReview = ViewBag.CanReview is bool b && b;
+    var isAdmin = User.IsInRole("Admin");
+    var isEditorOrUser = User.IsInRole("Editor") || User.IsInRole("User");
+}
+
+<br />
+
+<div class="container my-5">
+    <div class="product-show-wrapper">
+
+        <div class="card">
+            <partial name="ProdusInfo" model="Model"></partial>
+
+            <!-- zona cos si wishlist -->
+            <div class="mt-3 d-flex gap-2 px-3 pb-3">
+                @if (User.Identity != null && User.Identity.IsAuthenticated)
+                {
+                    <form asp-controller="Cart"
+                          asp-action="Add"
+                          method="post"
+                          class="d-inline d-flex align-items-center gap-2">
+                        @Html.AntiForgeryToken()
+                        <input type="hidden" name="productId" value="@Model.Id" />
+
+                        <input type="number"
+                               name="quantity"
+                               value="1"
+                               min="1"
+                               class="form-control"
+                               style="width: 90px;" />
+
+                        <button type="submit" class="btn btn-success">
+                            Adaugă în coș
+                        </button>
+                    </form>
+
+                    <form asp-controller="Wishlist"
+                          asp-action="Add"
+                          method="post"
+                          class="d-inline">
+                        @Html.AntiForgeryToken()
+                        <input type="hidden" name="productId" value="@Model.Id" />
+                        <button type="submit" class="btn btn-outline-secondary">
+                            Adaugă la wishlist ♡
+                        </button>
+                    </form>
+                }
+                else
+                {
+                    <button type="button"
+                            class="btn btn-success"
+                            data-bs-toggle="modal"
+                            data-bs-target="#loginCartModal">
+                        Adaugă în coș
+                    </button>
+
+                    <button type="button"
+                            class="btn btn-outline-secondary"
+                            data-bs-toggle="modal"
+                            data-bs-target="#loginWishlistModal">
+                        Adaugă la wishlist ♡
+                    </button>
+                }
+            </div>
+
+            @if (canManageProduct)
+            {
+                <div class="d-flex flex-row justify-content-between px-3 pb-3">
+                    <a class="btn btn-success"
+                       asp-controller="Products"
+                       asp-action="Edit"
+                       asp-route-id="@Model.Id">
+                        Editează produs
+                    </a>
+
+                    <form asp-controller="Products"
+                          asp-action="Delete"
+                          asp-route-id="@Model.Id"
+                          method="post"
+                          onsubmit="return confirm('Ești sigur că vrei să ștergi acest produs?');">
+                        @Html.AntiForgeryToken()
+                        <button type="submit" class="btn btn-danger">Șterge produs</button>
+                    </form>
+                </div>
+            }
+        </div>
+
+        @* scor mediu *@
+        @{
+            var ratingValues = Model.Reviews
+            .Where(r => r.Rating.HasValue)
+            .Select(r => r.Rating!.Value)
+            .ToList();
+
+            double? averageRating = ratingValues.Any() ? ratingValues.Average() : null;
+        }
+
+        @if (averageRating.HasValue)
+        {
+            <div class="alert alert-info mt-4">
+                Scor mediu al produsului:
+                <strong>@averageRating.Value.ToString("0.0")</strong> / 5
+                <span class="text-muted">
+                    (bazat pe @ratingValues.Count review-uri)
+                </span>
+            </div>
+        }
+
+        <br />
+
+        <!-- modal login cos -->
+        @if (User.Identity == null || !User.Identity.IsAuthenticated)
+        {
+            <div class="modal fade" id="loginCartModal" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title">Autentificare necesară</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">
+                            Pentru a continua, autentifică-te sau creează un cont.
+                        </div>
+                        <div class="modal-footer">
+                            <a class="btn btn-primary"
+                               asp-area="Identity"
+                               asp-page="/Account/Login"
+                               asp-route-returnUrl="@Url.Action("AddAfterLogin", "Cart", new { productId = Model.Id, quantity = 1 })">
+                                Login
+                            </a>
+                            <a class="btn btn-secondary"
+                               asp-area="Identity"
+                               asp-page="/Account/Register"
+                               asp-route-returnUrl="@Url.Action("AddAfterLogin", "Cart", new { productId = Model.Id, quantity = 1 })">
+                                Register
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal fade" id="loginWishlistModal" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title">Autentificare necesară</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">
+                            Pentru a continua, autentifică-te sau creează un cont.
+                        </div>
+                        <div class="modal-footer">
+                            <a class="btn btn-primary"
+                               asp-area="Identity"
+                               asp-page="/Account/Login"
+                               asp-route-returnUrl="@Url.Action("AddAfterLogin", "Wishlist", new { productId = Model.Id })">
+                                Login
+                            </a>
+                            <a class="btn btn-secondary"
+                               asp-area="Identity"
+                               asp-page="/Account/Register"
+                               asp-route-returnUrl="@Url.Action("AddAfterLogin", "Wishlist", new { productId = Model.Id })">
+                                Register
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+
+        <br /><br />
+
+        <!-- reviews -->
+        <div id="reviews-container" class="mb-3">
+            @foreach (var review in Model.Reviews)
+            {
+                <div class="container mb-3">
+                    <div class="row">
+                        <div class="col-md-8 offset-md-2">
+                            <div class="card">
+                                <div class="card-body">
+
+                                    @if (review.Rating.HasValue)
+                                    {
+                                        <p><strong>Rating:</strong> @review.Rating</p>
+                                    }
+
+                                    @if (!string.IsNullOrWhiteSpace(review.Comment))
+                                    {
+                                        <p><strong>Comentariu:</strong> @review.Comment</p>
+                                    }
+
+                                    <p class="text-muted"><small>@review.DatePosted</small></p>
+
+                                    @{
+                                        var isOwner = review.UserId == currentUserId;
+                                    }
+
+                                    @if (User.Identity != null && User.Identity.IsAuthenticated)
+                                    {
+                                        <div class="d-flex gap-2">
+                                            @if (isAdmin || (isEditorOrUser && isOwner))
+                                            {
+                                                <a class="btn btn-outline-primary btn-sm"
+                                                   asp-controller="Reviews"
+                                                   asp-action="Edit"
+                                                   asp-route-id="@review.Id">
+                                                    Editează
+                                                </a>
+                                            }
+
+                                            @if (isAdmin || (isEditorOrUser && isOwner))
+                                            {
+                                                <form method="post"
+                                                      asp-controller="Reviews"
+                                                      asp-action="Delete"
+                                                      asp-route-id="@review.Id"
+                                                      onsubmit="return confirm('Sigur vrei să ștergi acest review?');">
+                                                    @Html.AntiForgeryToken()
+                                                    <button class="btn btn-outline-danger btn-sm">
+                                                        Șterge
+                                                    </button>
+                                                </form>
+                                            }
+                                        </div>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+
+        <!-- formular review -->
+        @if (User.Identity != null && User.Identity.IsAuthenticated && canReview)
+        {
+            <div class="container mt-4" id="zona-review">
+                <div class="row">
+                    <div class="col-md-8 offset-md-2">
+                        <div class="card">
+                            <div class="card-header">Adaugă un review</div>
+                            <div class="card-body">
+                                <form method="post"
+                                      asp-controller="Reviews"
+                                      asp-action="Create">
+                                    @Html.AntiForgeryToken()
+
+                                    <input type="hidden" name="ProductId" value="@Model.Id" />
+
+                                    <div asp-validation-summary="All" class="text-danger mb-3"></div>
+
+                                    <div class="mb-3">
+                                        <label class="form-label">Rating (1-5)</label>
+                                        <select name="Rating" class="form-select">
+                                            <option value="">Fără rating</option>
+                                            @for (int i = 1; i <= 5; i++)
+                                            {
+                                                <option value="@i">@i</option>
+                                            }
+                                        </select>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label class="form-label">Comentariu</label>
+                                        <textarea name="Comment" class="form-control" rows="3"></textarea>
+                                    </div>
+
+                                    <button type="submit" class="btn btn-success">
+                                        Adaugă review
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+
+    </div>
+</div>
+
+
+<style>
+    body {
+        background-color: #f5f5f7;
+    }
+
+    .product-show-wrapper {
+        max-width: 1100px;
+        margin: auto;
+    }
+
+        .product-show-wrapper > .card {
+            border: none;
+            border-radius: 22px;
+            box-shadow: 0 20px 40px rgba(0,0,0,.08);
+            background: #fff;
+            overflow: hidden;
+        }
+
+        .product-show-wrapper .mt-3.d-flex {
+            background: rgba(0,0,0,.02);
+            border-top: 1px solid rgba(0,0,0,.06);
+            padding: 20px !important;
+        }
+
+        .product-show-wrapper .btn {
+            border-radius: 999px;
+            font-weight: 500;
+            padding: 10px 18px;
+        }
+
+        .product-show-wrapper .btn-success {
+            background: #4a6fff;
+            border: none;
+        }
+
+            .product-show-wrapper .btn-success:hover {
+                background: #3560ff;
+            }
+
+        .product-show-wrapper .btn-outline-secondary {
+            border-color: #d2d2d7;
+            color: #000;
+        } 
+            .product-show-wrapper .btn-outline-secondary:hover{
+                backround:#000;
+                color: #fff;
+            }
+        .product-show-wrapper input[type="number"],
+        .product-show-wrapper textarea,
+        .product-show-wrapper select {
+            border-radius: 14px;
+            border: 1px solid #d2d2d7;
+        }
+
+    .alert-info {
+        border-radius: 18px;
+        background: linear-gradient(135deg, #eef4ff, #f7faff);
+        border: none;
+        box-shadow: 0 8px 20px rgba(0,0,0,.05);
+    }
+
+    #reviews-container .card,
+    #zona-review .card {
+        border-radius: 20px;
+        border: none;
+        box-shadow: 0 12px 30px rgba(0,0,0,.06);
+    }
+
+    #zona-review .card-header {
+        background: none;
+        border-bottom: 1px solid rgba(0,0,0,.06);
+        font-weight: 600;
+    }
+</style>
+
+
+
+
+@* ======= Product Assistant (Gemini) - chat lateral ======= *@
+<style>
+    .assistant-panel {
+        position: fixed;
+        right: 18px;
+        bottom: 18px;
+        width: 340px;
+        max-width: calc(100vw - 36px);
+        height: 420px;
+        background: #fff;
+        border: 1px solid rgba(0,0,0,.10);
+        border-radius: 16px;
+        box-shadow: 0 12px 40px rgba(0,0,0,.12);
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        z-index: 1050;
+    }
+
+    .assistant-header {
+        padding: 10px 12px;
+        background: rgba(0,0,0,.03);
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+    }
+
+    .assistant-messages {
+        padding: 10px 12px;
+        flex: 1;
+        overflow: auto;
+        font-size: 14px;
+    }
+
+    .assistant-bubble {
+        padding: 8px 10px;
+        border-radius: 12px;
+        margin-bottom: 8px;
+        max-width: 90%;
+        white-space: pre-wrap;
+        word-break: break-word;
+    }
+
+    .assistant-user {
+        background: rgba(13,110,253,.10);
+        margin-left: auto;
+    }
+
+    .assistant-ai {
+        background: rgba(25,135,84,.10);
+    }
+
+    .assistant-footer {
+        padding: 10px 12px;
+        border-top: 1px solid rgba(0,0,0,.08);
+        display: flex;
+        gap: 8px;
+    }
+</style>
+
+<div class="assistant-panel" id="assistantPanel">
+    <div class="assistant-header">
+        <span>Product Assistant</span>
+        <button type="button" class="btn btn-sm btn-outline-secondary" id="assistantToggle">Ascunde</button>
+    </div>
+
+    <div class="assistant-messages" id="assistantMessages">
+        <div class="assistant-bubble assistant-ai">
+            Pune o intrebare despre produs. Raspund din descriere si FAQ.
+        </div>
+    </div>
+
+    <form class="assistant-footer" id="assistantForm" method="post">
+        @Html.AntiForgeryToken()
+        <input type="text" class="form-control" id="assistantInput" placeholder="Ex: Are garantie?" />
+        <button type="submit" class="btn btn-primary">Trimite</button>
+    </form>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+
+    <script>
+        (function () {
+            var panel = document.getElementById("assistantPanel");
+            var btnToggle = document.getElementById("assistantToggle");
+            var form = document.getElementById("assistantForm");
+            var input = document.getElementById("assistantInput");
+            var msgs = document.getElementById("assistantMessages");
+
+            var ascuns = false;
+
+            function adaugaMesaj(text, tip) {
+                var div = document.createElement("div");
+                div.className = "assistant-bubble " + (tip === "user" ? "assistant-user" : "assistant-ai");
+                div.textContent = text;
+                msgs.appendChild(div);
+                msgs.scrollTop = msgs.scrollHeight;
+            }
+
+            btnToggle.addEventListener("click", function () {
+                ascuns = !ascuns;
+                if (ascuns) {
+                    msgs.style.display = "none";
+                    form.style.display = "none";
+                    btnToggle.textContent = "Afiseaza";
+                    panel.style.height = "52px";
+                } else {
+                    msgs.style.display = "";
+                    form.style.display = "";
+                    btnToggle.textContent = "Ascunde";
+                    panel.style.height = "420px";
+                }
+            });
+
+            form.addEventListener("submit", async function (e) {
+                e.preventDefault();
+                var text = (input.value || "").trim();
+                if (!text) return;
+
+                adaugaMesaj(text, "user");
+                input.value = "";
+
+                var tokenEl = form.querySelector('input[name="__RequestVerificationToken"]');
+                var token = tokenEl ? tokenEl.value : "";
+
+                try {
+                    var resp = await fetch('@Url.Action("AskAssistant", "Products")', {
+                        method: "POST",
+                        headers: {
+                            "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8"
+                        },
+                        body: new URLSearchParams({
+                            "__RequestVerificationToken": token,
+                            "productId": "@Model.Id",
+                            "message": text
+                        })
+                    });
+
+                    var data = await resp.json();
+                    adaugaMesaj((data && data.answer) ? data.answer : "Momentan nu avem detalii despre acest aspect.", "ai");
+                } catch (err) {
+                    adaugaMesaj("Momentan nu avem detalii despre acest aspect.", "ai");
+                }
+            });
+        })();
+    </script>
+}

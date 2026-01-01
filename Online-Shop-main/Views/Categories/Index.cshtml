@@ -1,0 +1,161 @@
+@model IEnumerable<OnlineShop.Models.Category>
+
+<h1 class="text-center mb-4 fw-semibold">Lista categoriilor</h1>
+
+@if (TempData["message"] != null)
+{
+    <div class="alert alert-info text-center">
+        @TempData["message"]
+    </div>
+}
+
+@if (User.IsInRole("Admin") || User.IsInRole("Editor"))
+{
+    <div class="text-center mb-4">
+        <a asp-action="New" class="btn btn-outline-light-blue rounded-pill px-4 py-2">
+            Adaugă categorie nouă
+        </a>
+    </div>
+}
+
+<div class="row g-4">
+    @if (Model == null || !Model.Any())
+    {
+        <div class="col-12 text-center text-muted py-5">
+            Nu sunt categorii.
+        </div>
+    }
+    else
+    {
+        @foreach (var item in Model)
+        {
+            <div class="col-12 col-md-4">
+                <div class="card category-card h-100 shadow-sm rounded-4 p-4 bg-blue text-white d-flex flex-column justify-content-center align-items-center">
+                    <h4 class="fw-semibold text-center mb-0">@item.Name</h4>
+
+                    @if (User.IsInRole("Admin") || User.IsInRole("Editor"))
+                    {
+                        <div class="d-flex gap-2 mt-4">
+                            <a asp-action="Edit"
+                               asp-route-id="@item.Id"
+                               class="btn btn-edit btn-sm rounded-pill px-4">
+                                Editează
+                            </a>
+
+                            <form asp-action="Delete"
+                                  asp-route-id="@item.Id"
+                                  method="post"
+                                  class="d-inline"
+                                  onsubmit="return confirm('Sigur vrei să ștergi categoria?');">
+                                <button type="submit" class="btn btn-danger btn-sm rounded-pill px-4">
+                                    Șterge
+                                </button>
+                            </form>
+                        </div>
+                    }
+                    else
+                    {
+                        <a asp-controller="Products"
+                           asp-action="Index"
+                           asp-route-categoryId="@item.Id"
+                           class="btn btn-info btn-sm rounded-pill mt-4 px-4">
+                            Produse
+                        </a>
+                    }
+                </div>
+            </div>
+        }
+    }
+</div>
+
+<style>
+    body {
+        background-color: #f5f5f7;
+    }
+
+    /* Albastrul din imaginea ta */
+    .bg-blue {
+        background-color: #fff;
+    }
+
+    .category-card {
+        color: white;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+        .category-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(46, 78, 255, 0.4);
+        }
+
+        .category-card h4 {
+            color: black; /* font negru pentru numele categoriei */
+            flex-grow: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+            margin: 0;
+        }
+
+
+    .btn-edit {
+        background-color: black;
+        color: white;
+        font-weight: 500;
+        border: none;
+        transition: background-color 0.2s ease;
+    }
+
+        .btn-edit:hover {
+            background-color: #222222;
+            color: white;
+        }
+
+    .btn-danger {
+        background-color: #d9534f;
+        color: #fff;
+    }
+
+        .btn-danger:hover {
+            background-color: #c9302c;
+        }
+
+    .btn-info {
+        background-color: #4a6fff;
+        color: #fff;
+    }
+
+        .btn-info:hover {
+            background-color: #3560ff;
+            color: #fff;
+        }
+
+    /* Centrare verticală și orizontală text */
+    .category-card h4 {
+        flex-grow: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        margin: 0;
+    }
+
+    .btn-outline-light-blue {
+        background-color: #4a6fff;
+        color: white;
+        border: 2px solid white;
+        font-weight: 500;
+        transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+        .btn-outline-light-blue:hover,
+        .btn-outline-light-blue:focus {
+            background-color: white;
+            color: #2e4eff;
+            border-color: #2e4eff;
+            text-decoration: none;
+        }
+</style>
+
+

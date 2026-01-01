@@ -1,0 +1,112 @@
+﻿@model IEnumerable<OnlineShop.Models.Product>
+
+<h2 class="fw-semibold mb-4">Produsele mele propuse</h2>
+
+@if (!Model.Any())
+{
+    <p class="text-muted">Nu ai propus niciun produs încă.</p>
+}
+else
+{
+    <div class="row g-4">
+
+        @foreach (var p in Model)
+        {
+            <div class="col-12 col-md-4">
+                @* schimbat de la col-md-6 la col-md-4 pentru 3 pe rând *@
+                <div class="card h-100 border-0 rounded-4 shadow-sm overflow-hidden">
+
+                    @* IMAGINE PRODUS *@
+                    @if (!string.IsNullOrEmpty(p.ImageUrl))
+                    {
+                        <div class="bg-light">
+                            <img src="@p.ImageUrl"
+                                 alt="@p.Title"
+                                 class="w-100"
+                                 style="height:230px; object-fit:cover;">
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="bg-light d-flex align-items-center justify-content-center text-muted"
+                             style="height:180px;">
+                            Fără imagine
+                        </div>
+                    }
+
+                    <div class="p-4 d-flex flex-column h-100">
+
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div>
+                                <h4 class="fw-semibold mb-1">@p.Title</h4>
+                                <span class="text-muted small">@p.Category?.Name</span>
+                            </div>
+
+                            @if (p.Status == ProductStatus.Approved)
+                            {
+                                <span class="badge rounded-pill bg-success px-3 py-2">Aprobat</span>
+                            }
+                            else if (p.Status == ProductStatus.Pending)
+                            {
+                                <span class="badge rounded-pill bg-warning text-dark px-3 py-2">În așteptare</span>
+                            }
+                            else
+                            {
+                                <span class="badge rounded-pill bg-danger px-3 py-2">Respins</span>
+                            }
+                        </div>
+
+                        @if (!string.IsNullOrEmpty(p.AdminFeedback))
+                        {
+                            <div class="text-muted small fst-italic mb-3">
+                                <strong>Feedback admin:</strong> @p.AdminFeedback
+                            </div>
+                        }
+
+                        @if (p.Status != ProductStatus.Approved)
+                        {
+                            <div class="d-flex gap-2 mt-auto">
+
+                                <a asp-action="Edit"
+                                   asp-route-id="@p.Id"
+                                   class="btn btn-primary btn-sm rounded-pill px-4">
+                                    Editează
+                                </a>
+
+                                <form asp-controller="Products"
+                                      asp-action="Delete"
+                                      asp-route-id="@p.Id"
+                                      method="post"
+                                      onsubmit="return confirm('Ești sigur că vrei să ștergi acest produs?');">
+                                    <button type="submit"
+                                            class="btn btn-outline-danger btn-sm rounded-pill px-4">
+                                        Șterge
+                                    </button>
+                                </form>
+
+                            </div>
+                        }
+
+                    </div> @* end p-4 *@
+                </div>
+            </div>
+        }
+
+    </div>
+}
+
+
+<style>
+    .btn-primary  {
+        background: #4a6fff;
+        border: none;
+    }
+
+    .btn-primary :hover {
+            background: #3560ff;
+        }
+
+    .btn-outline-danger:hover {
+        background: red;
+    }
+</style>

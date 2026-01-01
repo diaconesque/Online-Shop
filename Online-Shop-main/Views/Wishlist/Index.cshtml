@@ -1,0 +1,183 @@
+﻿@*
+@model IEnumerable<OnlineShop.Models.WishlistItem>
+
+@{
+    ViewData["Title"] = "Wishlist";
+}
+
+<h2>Wishlist-ul meu</h2>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">Wishlist-ul meu este gol.</div>
+}
+else
+{
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Produs</th>
+                <th>Pret</th>
+                <th>Actiuni</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>
+                        <img src="@item.Product.ImageUrl" alt="@item.Product.Title" width="80" class="img-thumbnail" />
+                        <br />
+                        @item.Product.Title
+                    </td>
+                    <td>@item.Product.Price.ToString("C")</td>
+                    <td>
+                        <form asp-action="Remove" method="post" class="d-inline">
+                            <input type="hidden" name="id" value="@item.Id" />
+                            <button type="submit" class="btn btn-danger btn-sm">Sterge</button>
+                        </form>
+
+                        <!-- Formularul pentru a muta produsul din wishlist in cos -->
+                        <form asp-action="MoveToCart" method="post" class="d-inline">
+                            <input type="hidden" name="id" value="@item.Id" /> <!-- ID-ul produsului din wishlist -->
+                            <button type="submit" class="btn btn-success btn-sm">Adauga in cos</button>
+                        </form>
+                        
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@if (TempData["message"] != null)
+{
+    var type = TempData["messagetype"] ?? "alert-info";
+    <div class="alert @type mt-3">@TempData["message"]</div>
+}
+
+*@
+
+
+@model IEnumerable<OnlineShop.Models.WishlistItem>
+
+@{
+    ViewData["Title"] = "Wishlist";
+}
+
+<h2 class="fw-semibold mb-4">Wishlist-ul meu</h2>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info text-center">Wishlist-ul meu este gol.</div>
+}
+else 
+{
+    <div class="row g-4">
+        @foreach (var item in Model)
+        {
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm rounded-4 overflow-hidden d-flex flex-column">
+
+                    <img src="@item.Product.ImageUrl"
+                         alt="@item.Product.Title"
+                         class="w-100"
+                         style="height:180px; object-fit:cover;" />
+
+                    <div class="p-3 d-flex flex-column flex-grow-1">
+                        <a asp-controller="Products"
+                           asp-action="Show"
+                           asp-route-id="@item.Product.Id"
+                           class="stretched-link"></a>
+
+                        <h5 class="fw-semibold mb-2">@item.Product.Title</h5>
+                        <p class="text-primary fw-bold mb-3">@item.Product.Price.ToString("C")</p>
+
+                        <div class="mt-auto d-flex gap-2">
+                            <!-- Adauga in cos (stanga) -->
+                            <form asp-action="MoveToCart" method="post" class="d-inline flex-grow-1">
+                                <input type="hidden" name="id" value="@item.Id" />
+                                <button type="submit" class="btn btn-cart btn-sm w-100 rounded-pill">
+                                    Adaugă în coș
+                                </button>
+                            </form>
+
+                            <!-- sterge (dreapta) -->
+                            <form asp-action="Remove" method="post" class="d-inline flex-grow-1">
+                                <input type="hidden" name="id" value="@item.Id" />
+                                <button type="submit" class="btn btn-delete btn-sm w-100 rounded-pill">
+                                    Șterge
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        }
+    </div>
+}
+
+@if (TempData["message"] != null)
+{
+    var type = TempData["messagetype"] ?? "alert-info";
+    <div class="alert @type mt-3 text-center">@TempData["message"]</div>
+}
+
+<style>
+    body {
+        background-color: #f5f5f7;
+    }
+
+    .card {
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+    h5 {
+        font-size: 1.1rem;
+    }
+
+    .btn-sm {
+        font-weight: 600;
+    }
+
+    /* Buton albastru pentru Adaugă în coș */
+    .btn-cart {
+        background-color: #4a6fff;
+        color: white;
+        border: none;
+        transition: background-color 0.3s ease;
+    }
+
+        .btn-cart:hover,
+        .btn-cart:focus {
+            background-color: #3560ff;
+            color: white;
+        }
+
+    /* Buton alb pentru Șterge */
+    .btn-delete {
+        background-color: white;
+        color: #6c757d;
+        border: none;
+        transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+        .btn-delete:hover,
+        .btn-delete:focus {
+            background-color: #f8f9fa;
+            color: #495057;
+        }
+
+    .card form,
+    .card button {
+        position: relative;
+        z-index: 2;
+    }
+</style>
+

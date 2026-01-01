@@ -1,0 +1,173 @@
+wwwroot\css\site.css
+wwwroot\favicon.ico
+wwwroot\images\041a43c4-f6ca-49d4-9199-971e675dd181_Screenshot 2025-12-30 160752.png
+wwwroot\images\07486bce-79db-4340-995a-0835f466dde7_imagine2.jpg
+wwwroot\images\120a583b-3a8e-49a4-899c-413ab674fff8_imagine2.jpg
+wwwroot\images\147ad992-2281-4aa7-9fcf-5229f029faaf_imagine2.jpg
+wwwroot\images\1e188620-5746-4b9f-8967-ee07e327ef65_macbook.jpg
+wwwroot\images\24d39494-4290-4a66-ad5e-dd2cd1f4e8b3_iphone17.jpeg
+wwwroot\images\27bad2d8-0624-48e5-9ece-c5273fdc0286_iphone17.jpeg
+wwwroot\images\2baba978-5438-4bc2-bd18-15d75cd7da00_imagine2.jpg
+wwwroot\images\2fa9684a-613b-40bb-8310-9594b16132ed_macbook.jpg
+wwwroot\images\31c1362a-e839-41d5-bf12-5ee174457cd0_Screenshot 2025-12-30 160919.png
+wwwroot\images\33a73d22-de40-42a2-8bae-71b8163e83dc_airpods4.jpeg
+wwwroot\images\3a910d4c-7efb-4a73-866e-30b7c4bda3ab_Screenshot 2025-05-18 204930.png
+wwwroot\images\3ec3fd4d-3dac-416c-a156-e9d1f481b677_imagine2.jpg
+wwwroot\images\58f1fcc6-5e28-45b0-9900-370643346a5e_Screenshot 2025-12-30 155853.png
+wwwroot\images\5b9842e9-ad4a-4e00-a4ee-27f83cacf8c0_imagine2.jpg
+wwwroot\images\5e2b536f-808c-4a84-96e8-7d441eea8f5c_Screenshot 2025-12-30 155853.png
+wwwroot\images\6b3e8828-830a-44da-8632-b0c24dddf70e_Screenshot 2025-12-30 155853.png
+wwwroot\images\72667c5e-9a07-44fa-9296-05cdec32a223_iphone 17.jpeg
+wwwroot\images\732b6ecc-0c9d-4071-9394-f4300744f841_applewatch.jpeg
+wwwroot\images\74a6f661-ea5b-4e45-8292-dd97d5f1d84d_macbookm2.jpeg
+wwwroot\images\891d0552-d6ce-4c5a-be0a-a609e32d01ef_Screenshot 2025-05-18 204930.png
+wwwroot\images\8b74844a-3c5b-40ea-b11e-d4646ebaab30_ERD_IACOB_ALIN_OVIDIU.png
+wwwroot\images\8b7bd4f4-ad7e-47a7-b542-bc9099e0ebeb_Screenshot 2025-05-18 203823.png
+wwwroot\images\8d97f73c-6218-4175-96df-a6b690021a54_Screenshot 2025-12-30 161054.png
+wwwroot\images\91c1f793-cfad-4af8-8ae1-93907881e7fc_Screenshot 2026-01-01 181042.png
+wwwroot\images\92d24d4c-a5b1-44e2-ac7f-1848712ee8a6_Screenshot 2026-01-01 181119.png
+wwwroot\images\9424166d-5ca8-4b7b-aecd-2ef9a6d7a1f2_ipadair.jpeg
+wwwroot\images\94ede80f-d975-4bea-a308-c327592c82ba_Screenshot 2025-12-30 161054.png
+wwwroot\images\950bd46c-0606-48cb-bb4e-34a657a339bc_Screenshot 2025-12-30 155853.png
+wwwroot\images\958cdec3-5997-44a5-905d-5c7ecfa3a1fa_imagine2.jpg
+wwwroot\images\9b7371f6-0281-4c17-af0a-4d81dbc5c4f9_Screenshot 2025-12-30 160919.png
+wwwroot\images\a12f1eda-2897-45ef-9508-f6ac6781b5d3_macbookpro.jpeg
+wwwroot\images\a334e43d-3b98-426c-849c-51b003f54412_Screenshot 2025-12-30 155853.png
+wwwroot\images\aef18fb5-1a21-495d-aa45-d83dcd14abd6_Screenshot 2025-12-30 155853.png
+wwwroot\images\c025981b-1042-4446-8751-b5a01093e7c5_imagine2.jpg
+wwwroot\images\c09bedaa-40ef-4105-867a-d5b7b6d774e5_Screenshot 2025-12-30 155853.png
+wwwroot\images\c47f941a-2043-471d-8564-6b6e506197e0_Screenshot 2025-12-01 145550.png
+wwwroot\images\c8abbae5-7679-45bf-aa0e-70a38708563f_Screenshot 2025-12-30 160752.png
+wwwroot\images\d0206f49-cf64-4472-9e09-4b9aeda28d4e_imagine2.jpg
+wwwroot\images\d7dd6254-0e72-42aa-b604-c0827076ffdb_Screenshot 2025-03-30 143450.png
+wwwroot\images\da1d5673-647f-4fb2-aa71-c483ae2016a8_Screenshot 2025-05-18 204930.png
+wwwroot\images\e5ae16d3-3e31-4fb8-bada-0c876ca782ff_Screenshot 2025-05-18 204838.png
+wwwroot\images\e5e30794-1077-4da5-aa2c-4894808d0a10_Screenshot 2025-05-18 205013.png
+wwwroot\images\eafcb575-84d8-4e7e-9986-d33e8aeaca29_imagine2.jpg
+wwwroot\images\f887fada-9e4e-4bd4-ab17-ad8bc5faf105_Screenshot 2025-05-18 204930.png
+wwwroot\images\fd4f964e-e3e7-47f2-95c8-a6879ecd7722_ipad.jpg
+wwwroot\images\fe3a2b53-52b3-4985-8d1c-9b9e2fafc78e_Screenshot 2026-01-01 180854.png
+wwwroot\imagine2.jpg
+wwwroot\js\site.js
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+wwwroot\lib\bootstrap\LICENSE
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+wwwroot\lib\jquery-validation\dist\additional-methods.js
+wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+wwwroot\lib\jquery-validation\LICENSE.md
+wwwroot\lib\jquery\dist\jquery.js
+wwwroot\lib\jquery\dist\jquery.min.js
+wwwroot\lib\jquery\dist\jquery.min.map
+wwwroot\lib\jquery\dist\jquery.slim.js
+wwwroot\lib\jquery\dist\jquery.slim.min.js
+wwwroot\lib\jquery\dist\jquery.slim.min.map
+wwwroot\lib\jquery\LICENSE.txt
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\css\site.css
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\favicon.ico
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\js\site.js
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap.css
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\js\bootstrap.js
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\jquery-validation\dist\additional-methods.js
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\jquery-validation\dist\jquery.validate.js
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\jquery-validation\LICENSE.md
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\jquery\dist\jquery.js
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\jquery\dist\jquery.min.js
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\jquery\dist\jquery.min.map
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\jquery\dist\jquery.slim.js
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\jquery\dist\jquery.slim.min.js
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\jquery\dist\jquery.slim.min.map
+C:\Users\Administrator\Desktop\Online-Shop-main\Online-Shop-main\wwwroot\lib\jquery\LICENSE.txt

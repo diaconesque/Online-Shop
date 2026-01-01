@@ -1,0 +1,120 @@
+
+<br />
+<br />
+
+<div class="container my-4">
+    <div class="row g-4">
+        @foreach (var user in ViewBag.UsersList)
+        {
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card user-card h-100">
+
+                    <div class="card-body d-flex flex-column justify-content-between">
+
+                        <div class="user-info">
+                            <p>
+                                <i class="bi bi-person"></i>
+                                <strong>UserName:</strong> @user.UserName
+                            </p>
+
+                            <p>
+                                <i class="bi bi-envelope"></i>
+                                <strong>Email:</strong> @user.Email
+                            </p>
+
+                            @if (user.FirstName != null)
+                            {
+                                <p>
+                                    <i class="bi bi-person"></i>
+                                    <strong>Nume:</strong> @user.FirstName
+                                </p>
+                            }
+
+                            @if (user.LastName != null)
+                            {
+                                <p>
+                                    <i class="bi bi-person"></i>
+                                    <strong>Prenume:</strong> @user.LastName
+                                </p>
+                            }
+                        </div>
+
+                        <div class="d-flex justify-content-between gap-2 mt-4">
+                            <a asp-controller="Users"
+                               asp-action="Edit"
+                               asp-route-id="@user.Id"
+                               class="btn btn-outline-primary btn-sm rounded-pill flex-fill">
+                                Editare
+                            </a>
+
+                            <a asp-controller="Users"
+                               asp-action="Show"
+                               asp-route-id="@user.Id"
+                               class="btn btn-primary btn-sm rounded-pill flex-fill">
+                                Vizualizare
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+<br />
+<br />
+
+<style>
+    body {
+        background-color: #f5f5f7;
+    }
+
+    /* ===== USER CARD ===== */
+    .user-card {
+        border: none;
+        border-radius: 22px;
+        background: #ffffff;
+        box-shadow: 0 16px 40px rgba(0,0,0,.08);
+        transition: transform .2s ease, box-shadow .2s ease;
+    }
+
+        .user-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 24px 60px rgba(0,0,0,.12);
+        }
+
+    /* ===== INFO ===== */
+    .user-info p {
+        margin-bottom: 10px;
+        color: #1d1d1f;
+        font-size: 0.95rem;
+    }
+
+    .user-info i {
+        color: #4a6fff;
+        margin-right: 6px;
+    }
+
+    /* ===== BUTOANE ===== */
+    .btn-primary {
+        background-color: #4a6fff;
+        border: none;
+        font-weight: 500;
+    }
+
+        .btn-primary:hover {
+            background-color: #365cff;
+        }
+
+    .btn-outline-primary {
+        border-color: #4a6fff;
+        color: #4a6fff;
+        font-weight: 500;
+    }
+
+        .btn-outline-primary:hover {
+            background-color: #eef1ff;
+            color: #365cff;
+        }
+</style>

@@ -1,0 +1,265 @@
+﻿@*
+@model IEnumerable<OnlineShop.Models.CartItem>
+
+@{
+    ViewData["Title"] = "Cosul meu";
+    decimal total = 0;
+}
+
+<h2>Cosul meu</h2>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-info">Cosul este gol.</div>
+}
+else
+{
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Produs</th>
+                <th>Pret unitar</th>
+                <th>Cantitate</th>
+                <th>Subtotal</th>
+                <th>Actiuni</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                var subtotal = item.Quantity * item.Product.Price;
+                total += subtotal;
+                <tr>
+                    <td>
+                        <img src="@item.Product.ImageUrl" alt="@item.Product.Title" width="80" class="img-thumbnail" />
+                        <br />
+                        @item.Product.Title
+                    </td>
+                    <td>@item.Product.Price.ToString("C")</td>
+                    <td>
+                        <form asp-action="UpdateQuantity" method="post" class="d-flex">
+                            <input type="hidden" name="id" value="@item.Id" />
+                            <input type="number" name="quantity" value="@item.Quantity" min="1" class="form-control me-2" style="width:80px;" />
+                            <button type="submit" class="btn btn-primary btn-sm">Update</button>
+                        </form>
+                    </td>
+                    <td>@subtotal.ToString("C")</td>
+                    <td>
+                        <form asp-action="Remove" method="post">
+                            <input type="hidden" name="id" value="@item.Id" />
+                            <button type="submit" class="btn btn-danger btn-sm">Sterge</button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="3" class="text-end"><strong>Total:</strong></td>
+                <td colspan="2"><strong>@total.ToString("C")</strong></td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <form asp-action="Checkout" method="post">
+        <button type="submit" class="btn btn-success">Plaseaza comanda</button>
+    </form>
+}
+
+*@
+
+@model IEnumerable<OnlineShop.Models.CartItem>
+
+@{
+    ViewData["Title"] = "Coșul meu";
+    decimal total = 0;
+}
+
+<div class="container my-5 cart-wrapper">
+
+    <h2 class="mb-4 fw-semibold">Coșul meu</h2>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info rounded-4 shadow-sm">
+            Coșul este gol.
+        </div>
+    }
+    else
+    {
+        <div class="card cart-card">
+            <div class="table-responsive">
+                <table class="table cart-table mb-0">
+                    <thead>
+                        <tr>
+                            <th>Produs</th>
+                            <th>Preț</th>
+                            <th>Cantitate</th>
+                            <th>Subtotal</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        @foreach (var item in Model)
+                        {
+                            var subtotal = item.Quantity * item.Product.Price;
+                            total += subtotal;
+
+                            <tr>
+                                <td>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <img src="@item.Product.ImageUrl"
+                                             alt="@item.Product.Title"
+                                             class="cart-img" />
+
+                                        <span class="fw-medium">
+                                            @item.Product.Title
+                                        </span>
+                                    </div>
+                                </td>
+
+                                <td class="text-muted">
+                                    @item.Product.Price.ToString("C")
+                                </td>
+
+                                <td>
+                                    <form asp-action="UpdateQuantity"
+                                          method="post"
+                                          class="d-flex align-items-center gap-2">
+                                        <input type="hidden" name="id" value="@item.Id" />
+                                        <input type="number"
+                                               name="quantity"
+                                               value="@item.Quantity"
+                                               min="1"
+                                               class="form-control cart-qty" />
+                                        <button type="submit"
+                                                class="btn btn-outline-primary btn-sm rounded-pill">
+                                            Update
+                                        </button>
+                                    </form>
+                                </td>
+
+                                <td class="fw-semibold">
+                                    @subtotal.ToString("C")
+                                </td>
+
+                                <td>
+                                    <form asp-action="Remove" method="post">
+                                        <input type="hidden" name="id" value="@item.Id" />
+                                        <button type="submit"
+                                                class="btn btn-outline-danger btn-sm rounded-pill">
+                                            Șterge
+                                        </button>
+                                    </form>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+
+                    <tfoot>
+                        <tr class="cart-total-row">
+                            <td colspan="3" class="text-end fw-semibold">
+                                Total:
+                            </td>
+                            <td colspan="2" class="fw-bold fs-5">
+                                @total.ToString("C")
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+
+        <div class="d-flex justify-content-end mt-4">
+            <form asp-action="Checkout" method="post">
+                <button type="submit"
+                        class="btn btn-success btn-lg rounded-pill px-5">
+                    Plasează comanda
+                </button>
+            </form>
+        </div>
+    }
+</div>
+
+<style>
+    body {
+        background-color: #f5f5f7;
+    }
+
+    .cart-wrapper {
+        max-width: 1100px;
+    }
+
+    /* ===== CARD ===== */
+    .cart-card {
+        border: none;
+        border-radius: 22px;
+        box-shadow: 0 20px 40px rgba(0,0,0,.08);
+        overflow: hidden;
+    }
+
+    /* ===== TABLE ===== */
+    .cart-table th {
+        font-weight: 600;
+        color: #6e6e73;
+        background: #fafafa;
+        border-bottom: 1px solid #e5e5ea;
+        padding: 16px;
+    }
+
+    .cart-table td {
+        padding: 18px 16px;
+        vertical-align: middle;
+        border-top: 1px solid #f0f0f2;
+    }
+
+    .cart-table tr:hover {
+        background-color: #fafafa;
+    }
+
+    /* ===== IMAGINE ===== */
+    .cart-img {
+        width: 70px;
+        height: 70px;
+        object-fit: cover;
+        border-radius: 14px;
+        box-shadow: 0 4px 12px rgba(0,0,0,.08);
+    }
+
+    /* ===== INPUT CANTITATE ===== */
+    .cart-qty {
+        width: 80px;
+        border-radius: 12px;
+        border: 1px solid #d2d2d7;
+    }
+
+    /* ===== TOTAL ===== */
+    .cart-total-row td {
+        background: #fafafa;
+        border-top: 1px solid #e5e5ea;
+    }
+
+    /* ===== BUTOANE ===== */
+    .btn-success {
+        background: #4a6fff;
+        border: none;
+    }
+
+        .btn-success:hover {
+            background: #3560ff;
+        }
+
+    .btn-outline-primary {
+        border-color: #4a6fff;
+        color: #0071e3;
+    }
+
+        .btn-outline-primary:hover {
+            background: #4a6fff;
+        }
+
+    .btn-outline-danger:hover {
+        background: red;
+    }
+</style>
